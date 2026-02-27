@@ -1,0 +1,22 @@
+# config.yaml - Global Configuration Template
+database:
+  host: "your_remote_ip"
+  port: 3306
+  user: "app_user"
+  password: "your_app_password"
+  db_name: "profile_data"
+
+bright_data:
+  host: "brd.superproxy.io"
+  port: 22225
+  username: "brd-customer-xxxx-zone-your_zone"
+  password: "your_zone_password"
+
+scraper:
+  concurrency_limit: 100
+  timeout_seconds: 15
+  max_retries: 3
+  target_base_url: "https://example.com/profile/"
+  discovery_range:
+    start: 1
+    end: 1000
