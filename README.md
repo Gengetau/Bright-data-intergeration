@@ -1,7 +1,6 @@
 # Bright Data Integration - High-Performance Web Scraper
 
 > A production-ready, asynchronous web scraping system designed for large-scale data discovery and historical snapshot archiving.
-> Architecture proudly crafted by Nia 喵.
 
 ## 🚀 Key Features
 
