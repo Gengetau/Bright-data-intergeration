@@ -124,4 +124,4 @@ if __name__ == "__main__":
     try:
         asyncio.run(task.run())
     except KeyboardInterrupt:
-        logger.info("Graceful shutdown initiated... 喵")
+        logger.info("Graceful shutdown initiated...")

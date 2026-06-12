@@ -101,4 +101,4 @@ if __name__ == "__main__":
     try:
         asyncio.run(task.run())
     except KeyboardInterrupt:
-        logger.info("Process interrupted by user. Shutting down gracefully... 喵")
+        logger.info("Process interrupted by user. Shutting down gracefully...")
